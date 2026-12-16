@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Akmal+Hariri+;Tugas+Pertemuan+11+Ibu+Popon+Dauni+S.T.,MKom.;👋;Algorithm+Enthusiast;C%2B%2B+Developer;Problem+Solver;Always+Learning;Tugas+Mata+Kuliah" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Akmal+Hariri+;+Tugas+Pertemuan+11+Ibu+Popon+Dauni+S.T.,MKom+.;👋;Algorithm+Enthusiast;C%2B%2B+Developer;Problem+Solver;Always+Learning;Tugas+Mata+Kuliah" alt="Typing SVG" />
 
   <h3>Programmer • C++ • Algorithm • Logic</h3>
 
